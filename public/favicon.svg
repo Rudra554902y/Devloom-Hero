@@ -1,0 +1,41 @@
+<svg width="128" height="128" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(120)">
+      <stop stop-color="#9ED7FF" />
+      <stop offset="0.45" stop-color="#2D7FFF" />
+      <stop offset="1" stop-color="#0A0E27" />
+    </radialGradient>
+    <linearGradient id="lineGlow" x1="80" y1="70" x2="430" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FBFF" />
+      <stop offset="0.5" stop-color="#D4ECFF" />
+      <stop offset="1" stop-color="#7AB6FF" />
+    </linearGradient>
+    <linearGradient id="orbitGlow" x1="116" y1="130" x2="396" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A3C5FF" />
+      <stop offset="1" stop-color="#3F6DFF" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="120" fill="#050915"/>
+  <ellipse cx="256" cy="256" rx="162" ry="86" stroke="url(#orbitGlow)" stroke-width="10" transform="rotate(35 256 256)"/>
+  <ellipse cx="256" cy="256" rx="162" ry="86" stroke="url(#orbitGlow)" stroke-width="10" transform="rotate(-35 256 256)"/>
+  <path d="M256 76V168" stroke="url(#lineGlow)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M256 344V436" stroke="url(#lineGlow)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M76 256H168" stroke="url(#lineGlow)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M344 256H436" stroke="url(#lineGlow)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M152 152L216 216" stroke="url(#lineGlow)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M360 152L296 216" stroke="url(#lineGlow)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M152 360L216 296" stroke="url(#lineGlow)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M360 360L296 296" stroke="url(#lineGlow)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="76" r="12" fill="#E8F5FF"/>
+  <circle cx="256" cy="436" r="12" fill="#E8F5FF"/>
+  <circle cx="76" cy="256" r="12" fill="#E8F5FF"/>
+  <circle cx="436" cy="256" r="12" fill="#E8F5FF"/>
+  <circle cx="152" cy="152" r="12" fill="#E8F5FF"/>
+  <circle cx="360" cy="152" r="12" fill="#E8F5FF"/>
+  <circle cx="152" cy="360" r="12" fill="#E8F5FF"/>
+  <circle cx="360" cy="360" r="12" fill="#E8F5FF"/>
+  <path d="M256 167L334 212V300L256 345L178 300V212L256 167Z" fill="none" stroke="url(#lineGlow)" stroke-width="11"/>
+  <path d="M256 201L303 228V283L256 310L209 283V228L256 201Z" fill="#0A1C57" stroke="#E8F5FF" stroke-width="7"/>
+  <circle cx="256" cy="256" r="21" fill="url(#coreGlow)"/>
+</svg>

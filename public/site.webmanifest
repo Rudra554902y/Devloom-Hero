@@ -1,0 +1,16 @@
+{
+  "name": "DevLoom Technologies",
+  "short_name": "DevLoom",
+  "description": "Innovation Engineered for Tomorrow",
+  "theme_color": "#0a0e27",
+  "background_color": "#0a0e27",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/logo-mark.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
